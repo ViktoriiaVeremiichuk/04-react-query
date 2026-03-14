@@ -29,7 +29,7 @@ const MovieModal = ({ movie, onClose }: MovieModalProps) => {
     }
   };
 
-  return createPortal (
+  return createPortal(
     <div
       className={css.backdrop}
       role="dialog"
@@ -61,7 +61,7 @@ const MovieModal = ({ movie, onClose }: MovieModalProps) => {
         </div>
       </div>
     </div>,
-    document.getElementById("moviemodal-root")!
+    document.getElementById("moviemodal-root")!,
   );
 };
 
